@@ -190,6 +190,7 @@ static const enum libinput_config_tap_button_map button_map = LIBINPUT_CONFIG_TA
 static const char *termcmd[] = { "foot", NULL };
 static const char *menucmd[] = { "wmenu-run", NULL };
 static const char *firefoxcmd[] = { "firefox", NULL };
+static const char *porymapcmd[] = { "porymap", NULL };
 
 #include "shiftview.c"
 
@@ -224,6 +225,7 @@ static const Key keys[] = {
 	{ MODKEY|WLR_MODIFIER_SHIFT,                     XKB_KEY_greater,    tagmon,           {.i = WLR_DIRECTION_RIGHT} },
 	{ MODKEY,                                        XKB_KEY_b,          togglebar,        {0} },
 	{ MODKEY,                                        XKB_KEY_w,          spawn,            {.v = firefoxcmd} },
+	{ MODKEY,                                        XKB_KEY_p,          spawn,            {.v = porymapcmd} },
 	{ MODKEY,                                        XKB_KEY_d,          spawn,            {.v = menucmd} },
 	{ MODKEY,                                        XKB_KEY_Return,     spawn,            {.v = termcmd} },
 	{ MODKEY,                                        XKB_KEY_Left,       shiftview,        { .i = -1 } },
